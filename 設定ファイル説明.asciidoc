@@ -121,7 +121,9 @@ Colab上での学習の場合は「linux」を、WindowsのローカルPC上で�
 
 # クライアント側設定
 
-conf/myconfig.conf
+v0.3 対応
+
+conf/myconfig.conf ファイルの設定内容
 
 ## マイクとスピーカーの設定
 
@@ -151,12 +153,24 @@ conf/myconfig.conf
 }
 ```
 
-GPUのIDは「nvidia_smi」コマンドで表示されるIDを指定する。  
-GPUが無い場合やCPUでの変換をしたい場合は「false」を指定する。
+- GPUのIDは「nvidia_smi」コマンドで表示されるIDを指定する。  
+  GPUが無い場合やCPUでの変換をしたい場合は「false」を指定する。
+
+## 学習データファイルの指定
+
+
+
+```json
+  "path": {
+    "json":"..\\train_configs\\mytrain_config_multi.json",
+    "model":"..\\G\\multi_da\\G_50000.pth",
+  }
+```
 
 ## リアルタイム変換時のフレームの設定
 
-リアルタイム変換時に負荷や音質に応じた設定。
+リアルタイム変換時に負荷や音質に応じた設定。  
+リアルタイム変換時の遅延時間や音質に影響する。
 
 ```json
 "vc_conf": {
@@ -220,4 +234,11 @@ GPUが無い場合やCPUでの変換をしたい場合は「false」を指定す
 }
 ```
 
-ノイズリダクション機能を使う場合は「true」を指定する。
+```json
+"path": {
+  "noise":"..\\noise.wav"
+}
+```
+
+- others.use_nr : ノイズリダクション機能を使う場合は「true」を指定する。
+- path.noise : 無音時のマイク入力を録音したファイルを指定する。
