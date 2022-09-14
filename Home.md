@@ -1,5 +1,85 @@
-Welcome to the MMVC_Trainer wiki!
+# MMVC - AIを使ったリアルタイムボイスチェンジャー
+====
+
+## MMVCとは
+
+MMVCはAIを使ったリアルタイムボイスチェンジャー「MMVC(RealTime-Many to Many Voice Conversion)」です。  
+MMVCはMMVC_Trainerと MMVC_Clientで構成されており、基本的にはGoogle Colab上で音声を学習し、その学習済みデータを使って自分のPC上でリアルタイムにボイスチェンジを行うことができるアプリです。  
+Google Colabを用いることで、個人の環境に依存せず、かつ簡単に機械学習の学習フェーズを実行可能です。
+
+### MMVC_Trainer
+MMVCの学習を行うColab上のアプリ  
+https://github.com/isletennos/MMVC_Client
+
+### MMVC_Client
+MMVCでボイスチェンジを行うPC上のアプリ  
+https://github.com/isletennos/MMVC_Client
+
+## concept
+「簡単」「だれでも」「好きな声に」「リアルタイムで」
+
+## Requirement
+・Google アカウント
+
+## Install
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/isletennos/MMVC_Trainer/blob/main/notebook/00_Clone_Repo.ipynb)    
+上のリンクからGoogle Colaboratoryを開いて、中のセルを実行してください。
+
+## 詳細説明
 
 - [[設定ファイル説明]]
 - [[ローカル環境構築]]
 - [[音声ライブラリ]]
+
+## MMVCの利用規約 及び MMVC用音源の配布先(2022/08/10)
+
+本ソフトウェアの利用規約は基本的にMITライセンスに準拠します。  
+1. このソフトウェアは、コピー利用、配布、変更の追加、変更を加えたもの再配布、商用利用、有料販売など  
+どなたでも自由にお使いいただくことができます。
+2. ライセンスの記載が可能なプラットフォームでの利用の場合、下記クレジットどちらかををご利用ください。  
+**VRCでの利用などライセンス記載が不可の場合、記載は不要です。**  
+(可能であればパターン2を使ってくれると製作者はうれしいです) 
+3. このソフトウェアについて、製作者はいかなる保証も致しません。  
+また、このソフトウェアを利用したことで問題が起きた際に、ソフトウェアの製作者は一切の責任を負いません。  
+4. このソフトウェアで利用する音声データは、必ず元の音声データの所持者の許諾を得たものを利用すること。  
+または音声データの配布元の利用規約内で利用すること。  
+
+### MMVC公式配布の音声データの利用規約とダウンロード先について
+
+MMVCの利用規約とは別に、下記音声データを利用する場合、それぞれの音声ライブラリ提供者様の利用規約に同意する必要があります。  
+※本ソフトウェアでは下記企業様・団体様に特別に許可を頂き、音声データを本ソフトウェア用に改変、再配布を行っております。  
+
+#### SSS LLC.
+[[利用規約](https://zunko.jp/guideline.html)][[ずんだもん 音声データ](https://drive.google.com/file/d/1h8Ajyvoig7Hl3LSSt2vYX0sUHX3JDF3R/view?usp=sharing)]　※本ソフトウェアに同梱しているものと同様の音声データになります  
+[[利用規約](https://zunko.jp/guideline.html)][[九州そら 音声データ](https://drive.google.com/file/d/1MXfMRG_sjbsaLihm7wEASG2PwuCponZF/view?usp=sharing)]  
+[[利用規約](https://zunko.jp/guideline.html)][[四国めたん 音声データ](https://drive.google.com/file/d/1iCrpzhqXm-0YdktOPM8M1pMtgQIDF3r4/view?usp=sharing)]  
+
+#### 春日部つむぎプロジェクト様
+[[利用規約](https://tsumugi-official.studio.site/rule)][[春日部つむぎ 音声データ](https://drive.google.com/file/d/14zE0F_5ZCQWXf6m6SUPF5Y3gpL6yb7zk/view?usp=sharing)]  
+
+### ライセンス表記について  
+ずんだもん/四国めたん/九州そら/春日部つむぎ  
+の3キャラクターを利用する場合に限り、下記ライセンスパターンに加えて、どのツールで作られた音声かわかるように  
+```
+MMVC:ずんだもん  
+MMVC:ずんだもん/四国めたん
+```
+等の記載を下記ライセンスパターンと一緒に記載ください。  
+こちらも**VRCでの利用などライセンス記載が不可の場合、記載は不要です。**  
+
+ライセンスパターン 1　
+```
+Copyright (c) 2022 Isle.Tennos　
+Released under the MIT license　
+https://opensource.org/licenses/mit-license.php
+```
+
+ライセンスパターン 2　
+```
+MMVCv1.x.x.x(使用バージョン)　
+Copyright (c) 2022 Isle.Tennos　
+Released under the MIT license　
+https://opensource.org/licenses/mit-license.php
+git:https://github.com/isletennos/MMVC_Trainer
+community(discord):https://discord.gg/PgspuDSTEc
+```
