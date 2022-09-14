@@ -8,21 +8,40 @@ Google Colabを用いることで、個人の環境に依存せず、かつ簡�
 
 ### MMVC_Trainer
 MMVCの学習を行うColab上のアプリ  
-https://github.com/isletennos/MMVC_Client
+https://github.com/isletennos/MMVC_Trainer
 
 ### MMVC_Client
 MMVCでボイスチェンジを行うPC上のアプリ  
 https://github.com/isletennos/MMVC_Client
 
-## concept
+## コンセプト
+
 「簡単」「だれでも」「好きな声に」「リアルタイムで」
 
-## Requirement
-・Google アカウント
+## 必要なもの
 
-## Install
+- Googleアカウント
+
+## インストールと導入方法
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/isletennos/MMVC_Trainer/blob/main/notebook/00_Clone_Repo.ipynb)    
 上のリンクからGoogle Colaboratoryを開いて、中のセルを実行してください。
+
+### 詳しい導入方法動画
+
+### v1.2.1.x 版
+v1.3でもほぼこのチュートリアル動画の通りでも導入できます。
+| 前準備編　　　 | [ニコニコ動画](https://www.nicovideo.jp/watch/sm40415108) | [YouTube](https://www.youtube.com/watch?v=gq1Hpn5CARw&ab_channel=popi) |
+|:--------------|:------------|:------------|
+| 要修正音声　　 | [ニコニコ動画](https://www.nicovideo.jp/watch/sm40420683)| [YouTube](https://youtu.be/NgzC7Nuk6gg)  |
+| 前準備編2 　　 | [ニコニコ動画](https://www.nicovideo.jp/watch/sm40445164)| [YouTube](https://youtu.be/m4Jew7sTs9w)  
+| 学習編_前1　　 | [ニコニコ動画](https://www.nicovideo.jp/watch/sm40467662)| [YouTube](https://youtu.be/HRSPEy2jUvg)  
+| 学習編_前2　　 | [ニコニコ動画](https://www.nicovideo.jp/watch/sm40473168)| [YouTube](https://youtu.be/zQW59vrOSuA)  
+| 学習編_後 　　 | [ニコニコ動画](https://www.nicovideo.jp/watch/sm40490554)| [YouTube](https://www.youtube.com/watch?v=uB3YfdKzo-g&ab_channel=popi)  
+| リアルタイム編 | [ニコニコ動画](https://www.nicovideo.jp/watch/sm40415108)| [YouTube](https://youtu.be/Al5DFCvKLFA)  
+| 質問編　　　　 | [ニコニコ動画](https://www.nicovideo.jp/watch/sm40599514)| [YouTube](https://youtu.be/aGBcqu5M6-c)  
+| 応用編_九州そら| [ニコニコ動画](https://www.nicovideo.jp/watch/sm40647601)| [YouTube](https://youtu.be/MEXKZoHVd-A)  
+| 応用編_音街ウナ| [ニコニコ動画](https://www.nicovideo.jp/watch/sm40714406)| [YouTube](https://youtu.be/JDMlRz-PkSE)  
 
 ## 詳細説明
 
