@@ -100,7 +100,8 @@ min/maxの指定があるものは、その間でランダムに値が設定さ�
 }
 ```
 
-Colab上での学習の場合は「linux」を、WindowsのローカルPC上で学習させる場合には「windows」を指定する。
+- Colab上での学習の場合は「linux」を指定する。  
+  WindowsのローカルPC上で学習させる場合には「windows」を指定する。
 
 
 ## 学習モデル設定
@@ -158,14 +159,17 @@ conf/myconfig.conf ファイルの設定内容
 
 ## 学習データファイルの指定
 
-
+学習済み学習データファイルを指定する。
 
 ```json
-  "path": {
-    "json":"..\\train_configs\\mytrain_config_multi.json",
-    "model":"..\\G\\multi_da\\G_50000.pth",
-  }
+"path": {
+  "json": "..\\train_configs\\train_config.json",
+  "model": "..\\G\\G_50000.pth",
+}
 ```
+
+- json : 学習時に使ったネットワークの設定ファイルを指定する。
+- model : 学習済みの「G_【学習回数】.pth」ファイルを指定する。
 
 ## リアルタイム変換時のフレームの設定
 
