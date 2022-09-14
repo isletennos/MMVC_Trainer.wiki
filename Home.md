@@ -54,9 +54,10 @@ v1.3でもほぼこのチュートリアル動画の通りでも導入できま�
 このWikiサイトか下記サイトをご参考ください。  
 https://mmvc.readthedocs.io/ja/latest/index.html
 
-## MMVCコミュニティサーバ(discord)
+## MMVCコミュニティ(Discord)
 
 開発の最新情報や、不明点のお問合せ、MMVCの活用法などMMVCに関するコミュニティサーバです。  
+最新情報はDiscord上でやり取りされている場合が多く、疑問点などへの回答もすぐ誰かがしてくれることが多いので、参加されることをお勧めします。  
 https://discord.gg/PgspuDSTEc
 
 ## MMVCの利用規約 及び MMVC用音源の配布先(2022/08/10)
@@ -131,6 +132,6 @@ community(discord):https://discord.gg/PgspuDSTEc
 https://arxiv.org/abs/2106.06103  
 https://github.com/jaywalnut310/vits
 
-## Author
+## 開発者
 Isle Tennos  
 Twitter : https://twitter.com/IsleTennos
