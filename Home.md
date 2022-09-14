@@ -52,9 +52,7 @@ v1.3でもほぼこのチュートリアル動画の通りでも導入できま�
 
 ## Q&A
 
-[[FAQ]]
-このWikiサイトか下記サイトをご参考ください。  
-https://mmvc.readthedocs.io/ja/latest/index.html
+[[FAQ]]のページを参照いただくか、下記のMMVCコミュニティで質問してみてください。  
 
 ## MMVCコミュニティ
 
