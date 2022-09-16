@@ -24,8 +24,7 @@ https://github.com/isletennos/MMVC_Client
 
 ## インストールと導入方法
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/isletennos/MMVC_Trainer/blob/main/notebook/00_Clone_Repo.ipynb)    
-上のリンクからGoogle Colaboratoryを開いて、中のセルを実行してください。
+このリポジトリをダウンロードして、展開、展開したディレクトリをgoogle drive上にアップロードしてください。
 
 ### 詳しい導入方法動画
 
