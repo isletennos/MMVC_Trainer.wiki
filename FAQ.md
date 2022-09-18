@@ -28,6 +28,7 @@
 
 ## ファインチューニング用のモデルを読み込みの失敗場合
 
+### 読み込み失敗例(1)
 下記はファインチューニング用のモデルを読み込みに失敗したときのエラーログになります。
 
 ```text
@@ -56,7 +57,30 @@
 
 ファインチューニング用のモデルの読み込みに失敗しています。  
 /finemodel 配下に finemodel用のモデルファイル(.pth)がありますか？  
-(v1.1.0 では G_232000.pthとD_232000.pth)
+(v1.1.0 では G_232000.pthとD_232000.pth)  
+
+
+### 読み込み失敗例(2)
+下記はファインチューニング用のモデルを読み込みに失敗したときのエラーログになります。
+
+```
+-- Process 0 terminated with the following error:
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.7/dist-packages/torch/multiprocessing/spawn.py", line 59, in _wrap
+    fn(i, *args)
+  File "{GoogleドライブにMMVCを置いたパス}/train_ms.py", line 131, in run
+    _, _, _, epoch_str = utils.load_checkpoint(hps.fine_model_g, net_g, optim_g)
+  File "{GoogleドライブにMMVCを置いたパス}/utils.py", line 20, in load_checkpoint
+    checkpoint_dict = torch.load(checkpoint_path, map_location='cpu')
+  File "/usr/local/lib/python3.7/dist-packages/torch/serialization.py", line 593, in load
+    return _legacy_load(opened_file, map_location, pickle_module, **pickle_load_args)
+  File "/usr/local/lib/python3.7/dist-packages/torch/serialization.py", line 762, in _legacy_load
+    magic_number = pickle_module.load(f, **pickle_load_args)
+EOFError: Ran out of input
+```
+
+ファインチューニング用のファイルは存在しますが、通信の失敗などが理由で中身が壊れているようです。  
+ダウンロードをもう一度試してみてください。  
 
 
 ## detasetにデータが正しく配置されていない場合
