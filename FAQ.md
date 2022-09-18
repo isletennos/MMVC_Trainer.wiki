@@ -166,7 +166,7 @@ Train_MMVC.ipynbの下にある
 
 ## 学習中に「WavFileWarning: Chunk (non-data) not understood, skipping it.」が出る
 
-学習で使用するファイルによっては出ますが、問題なく学習できています。
+学習で使用するファイルによっては出ますが、問題なく学習できています。  
 安心して学習を継続してください。
 
 
