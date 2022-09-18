@@ -149,7 +149,7 @@ Train_MMVC.ipynbの下にある
 ```text
    Traceback (most recent call last):
       File "{あなたのパス}/rt-mmvc-client-GPU.py",line 424,in <module>
-      File "{あなたのパス*/rt-mmvc-client-GPU.py",line 402, in config_get
+      File "{あなたのパス}/rt-mmvc-client-GPU.py",line 402, in config_get
    OSError:[Error 22] Invalid argument: "{あなたのパス}/myprofile.json"
 ```
 
