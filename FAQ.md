@@ -211,3 +211,15 @@ GPU版でもCPUの負荷が結構高く逆にGPUの負荷がほとんどかか�
 
 
 # その他
+
+## クライアント起動時に毎回myprofile.confを指定するのが面倒です
+
+myprofile.confのpathはコマンドライン引数でも指定することが可能です。  
+一例としてwindowsにおける設定方法を記載します。
+
+1. mmvc_client_GPU.exeのショートカットを作成する。
+2. 作成したmmvc_client_GPU.exeのショートカットのプロパティを開く。
+3. リンク先(T):の項目でmmvc_client_GPU.exeのpathの後ろに半角スペースを一つ開けmyprofile.confのpathを追記する。  
+  (例)D:\mmvc_client_GPU\mmvc_client_GPU.exe D:\mmvc_client_GPU\myprofile.conf
+4. OKボタンを押して設定を保存する。
+5. 作成したショートカットから起動すればmyprofile.confが自動で読み込まれます。
