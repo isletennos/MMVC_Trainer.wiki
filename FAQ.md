@@ -170,6 +170,19 @@ Train_MMVC.ipynbの下にある
 学習で使用するファイルによっては出ますが、問題なく学習できています。  
 安心して学習を継続してください。
 
+## 02_Train_MMVC.ipynbのグラフ(TensorBoard)とデータ出力先のtrain.logで、loss/g/mel値が異なる。どちらが正しい？
+
+train.logで記録されている値の方が正確です。
+
+## train.logの簡単な見かたを教えて
+train.logをブラウザで開き、検索(Ctrl + F)で「loss/g/mel : tensor(」で検索します。  
+「(」の後の数字がloss/g/melです。  
+次の行に書いてあるG_0000.pthが対応しています。  
+  
+以下はログの一例です。  
+太字になっているところがloss/g/melの値と対応するファイル名です。
+> 2022-09-07 02:03:19,424	20220306_24000	INFO	loss/g/mel : tensor(**_19.8860_**, device='cuda:0') lloss/g/kl : tensor(1.3589, device='cuda:0') lloss/g/note_kl : tensor(6.2868, device='cuda:0')
+> 2022-09-07 02:03:19,426	20220306_24000	INFO	Saving model and optimizer state at iteration 41 to ./logs/20220306_24000/**_G_4000.pth_**
 
 # MMVC_Clientでエラーが発生する
 
