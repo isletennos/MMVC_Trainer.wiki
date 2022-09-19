@@ -161,16 +161,16 @@ Train_MMVC.ipynbの下にある
 現在はTPUに対応していません。
 
 
-## 問題点を修正したのに同じエラーが出る
+## 問題点を修正したのに同じエラーが出ます
 
 データ修正後 config ファイルを作り直ししないとダメな場合があるので、作り直して再度試してください。
 
-## 学習中に「WavFileWarning: Chunk (non-data) not understood, skipping it.」が出る
+## 学習中に「WavFileWarning: Chunk (non-data) not understood, skipping it.」が出ます。何か間違えているのでしょうか？
 
 学習で使用するファイルによっては出ますが、問題なく学習できています。  
 安心して学習を継続してください。
 
-## 02_Train_MMVC.ipynbのグラフ(TensorBoard)とデータ出力先のtrain.logで、loss/g/mel値が異なる。どちらが正しい？
+## 02_Train_MMVC.ipynbのグラフ(TensorBoard)とデータ出力先のtrain.logで、loss/g/mel値が異なります。どちらが正しいですか？
 
 train.logで記録されている値の方が正確です。
 
@@ -267,3 +267,8 @@ myprofile.confのpathはコマンドライン引数でも指定することが�
   (例)D:\mmvc_client_GPU\mmvc_client_GPU.exe D:\mmvc_client_GPU\myprofile.conf
 4. OKボタンを押して設定を保存する。
 5. 作成したショートカットから起動すればmyprofile.confが自動で読み込まれます。
+
+
+## 私のコーパスをMMVC公式サポート音源にしたいです
+
+[原作者のTwitter](https://twitter.com/IsleTennos)か、[MMVCコミュニティサーバ](https://discord.gg/PgspuDSTEc)のIsleTennos#5740にDMにてお問合せください。
