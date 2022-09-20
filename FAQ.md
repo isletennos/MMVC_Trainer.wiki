@@ -1,4 +1,4 @@
-# MMVC_Trainerに関して
+# MMVC_Trainerについて
 ## 「4 MMVCの学習に必要なconfig系Fileを作成する」でエラーが発生する
 
 ### テキストファイルがUTF-8形式でない場合
@@ -184,7 +184,7 @@ train.logをブラウザで開き、検索(Ctrl + F)で「loss/g/mel : tensor(�
 > 2022-09-07 02:03:19,424	20220306_24000	INFO	loss/g/mel : tensor(**_19.8860_**, device='cuda:0') lloss/g/kl : tensor(1.3589, device='cuda:0') lloss/g/note_kl : tensor(6.2868, device='cuda:0')  
 > 2022-09-07 02:03:19,426	20220306_24000	INFO	Saving model and optimizer state at iteration 41 to ./logs/20220306_24000/**_G_4000.pth_**
 
-# MMVC_Clientでエラーが発生する
+# MMVC_Clientについて
 
 ## ファイルの指定方法が間違ってる場合(ローカル版)
 
@@ -231,6 +231,19 @@ path指定の区切り子は下記例のように記述してください。
 GPU版でもCPUの負荷が結構高く逆にGPUの負荷がほとんどかからないためGPU版を利用してください。
 
 
+## クライアント起動時にmyprofile.confを自動で読み込ませたいです
+
+myprofile.confのpathはコマンドライン引数でも指定することが可能です。  
+一例としてwindowsにおける設定方法を記載します。
+
+1. mmvc_client_GPU.exeのショートカットを作成する。
+2. 作成したmmvc_client_GPU.exeのショートカットのプロパティを開く。
+3. リンク先(T):の項目でmmvc_client_GPU.exeのpathの後ろに半角スペースを一つ開けmyprofile.confのpathを追記する。  
+  (例)D:\mmvc_client_GPU\mmvc_client_GPU.exe D:\mmvc_client_GPU\myprofile.conf
+4. OKボタンを押して設定を保存する。
+5. 作成したショートカットから起動すればmyprofile.confが自動で読み込まれます。
+
+
 # データセットについて
 
 ## 学習データの自分の声と変換先のテキスト内容は一致させる必要はありますか
@@ -255,19 +268,6 @@ GPU版でもCPUの負荷が結構高く逆にGPUの負荷がほとんどかか�
 
 
 # その他
-
-## クライアント起動時に毎回myprofile.confを指定するのが面倒です
-
-myprofile.confのpathはコマンドライン引数でも指定することが可能です。  
-一例としてwindowsにおける設定方法を記載します。
-
-1. mmvc_client_GPU.exeのショートカットを作成する。
-2. 作成したmmvc_client_GPU.exeのショートカットのプロパティを開く。
-3. リンク先(T):の項目でmmvc_client_GPU.exeのpathの後ろに半角スペースを一つ開けmyprofile.confのpathを追記する。  
-  (例)D:\mmvc_client_GPU\mmvc_client_GPU.exe D:\mmvc_client_GPU\myprofile.conf
-4. OKボタンを押して設定を保存する。
-5. 作成したショートカットから起動すればmyprofile.confが自動で読み込まれます。
-
 
 ## 私のコーパスをMMVC公式サポート音源にしたいです
 
