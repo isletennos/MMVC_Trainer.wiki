@@ -272,3 +272,8 @@ myprofile.confのpathはコマンドライン引数でも指定することが�
 ## 私のコーパスをMMVC公式サポート音源にしたいです
 
 [原作者のTwitter](https://twitter.com/IsleTennos)か、[MMVCコミュニティサーバ](https://discord.gg/PgspuDSTEc)のIsleTennos#5740にDMにてお問合せください。
+
+## MMVCで使っている技術や動作原理について知りたいです。
+
+MMVCはVITSと呼ばれる技術、および[ソースコード](https://github.com/jaywalnut310/vits)を元に作られています。  
+[【機械学習】VITSでアニメ声へ変換できるボイスチェンジャー&読み上げ器を作った話](https://qiita.com/zassou65535/items/00d7d5562711b89689a8)が概念を理解する上で大変参考になります。
