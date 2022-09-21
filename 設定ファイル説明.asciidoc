@@ -87,8 +87,9 @@ configs/train_config.json ファイルの設定内容
 - max_amplitude : ノイズを載せる最大値
 - frequency_mask_p : 周波数帯で音を消すのDAを行う確率。1で100%の確率で周波数帯で音を消すのDAを行う。どこの周波数帯が消されるかはランダム。
 
-min/maxの指定があるものは、その間でランダムに値が設定される。
-
+min/maxの指定があるものは、その間でランダムに値が設定される。  
+DAを掛けたほうが、音量や音程への追従性が良くなるが、学習時間は増大する。  
+ノイズを載せる系のDAはノイズを減らすように学習するよう設計されているが、実験であまりよい結果がでなかったためデフォルトでは確率0に設定されている。
 
 ## 動作環境設定
 
@@ -141,7 +142,7 @@ conf/myconfig.conf ファイルの設定内容
 デバイスの指定には「output_audio_device_list.exe」を実行して出力される「audio_device_list.txt」に書かれているデバイス名またはデバイス番号を利用する。
 
 - input_device1 : マイクのデバイス名またはデバイス番号を指定する。
-- input_device2 : BGMを入れたい場合など、変換を行わない入力デバイス名またはデバイス番号を指定する。
+- input_device2 : BGMを入れたい場合など、変換を行わない入力デバイス名またはデバイス番号を指定する。BGM等を入れない場合は「false」を指定する。
 - output_device : スピーカーのデバイス名またはデバイス番号を指定する。
 
 ## 変換用GPUの設定
@@ -207,8 +208,8 @@ conf/myconfig.conf ファイルの設定内容
 }
 ```
 
-- others.input_filename : 変換したいサンプル音声ファイル
-- others.output_filename : 出力する音声ファイル
+- others.input_filename : 変換したいサンプル音声ファイル。この設定項目がなかった場合はマイクからのリアルタイム変換を行う。
+- others.output_filename : 出力する音声ファイル。この設定項目がなかった場合はスピーカーへの出力を行う。
 - vc_conf.source_id : サンプル音声ファイルの変換元話者ID
 - vc_conf.target_id : 変換先話者ID
 
@@ -224,13 +225,13 @@ conf/myconfig.conf ファイルの設定内容
 }
 ```
 
-- voice_selector : 「true」で音声選択を行えるようにする。
+- voice_selector : 「true」で音声選択を行えるようにする。「false」の場合音声選択ウィンドウは表示されず、source_idからtarget_idへのVCが行われる。
 - voice_list : 切り替えたい変換先話者IDのリスト
 - voice_label : ボタン表示上の変換先話者のリスト
 
 ## ノイズリダクションの設定
 
-ノイズリダクション機能を利用するか設定。
+ノイズリダクション機能を利用する設定。
 
 ```json
 "others": {
