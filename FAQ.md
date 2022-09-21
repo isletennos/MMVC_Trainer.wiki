@@ -174,7 +174,7 @@ Train_MMVC.ipynbの下にある
 
 データ修正後 config ファイルを作り直ししないとダメな場合があるので、作り直して再度試してください。
 
-## 学習中に「WavFileWarning: Chunk (non-data) not understood, skipping it.」が出ます。何か間違えているのでしょうか？
+## 学習中に「WavFileWarning: Chunk (non-data) not understood, skipping it.」が出る
 
 学習で使用するファイルによっては出ますが、問題なく学習できています。  
 安心して学習を継続してください。
