@@ -84,6 +84,15 @@ EOFError: Ran out of input
 01_Create_Configfile.ipynbの「3 事前学習済みモデルのダウンロード」までを実行することで、正しいファイルを取得できます。  
 「3 事前学習済みモデルのダウンロード」が終わった後で、再度02_Train_MMVC.ipynbを実行すると学習が開始されます。
 
+#### 読み込み失敗例「ValueError: loaded state dict contains a parameter group that doesn't match the size of optimizer's group」
+
+```
+ValueError: loaded state dict contains a parameter group that doesn't match the size of optimizer's group
+```
+
+このエラーは、最初に読み込んでる学習済みデータG,Dがバージョン違いで読み込めない場合に出ます。  
+学習済みデータがバージョン毎に互換性がない場合があるため、バージョンに合った学習済みデータをダウンロードして利用してください。
+
 
 ## detasetにデータが正しく配置されていない場合
 
