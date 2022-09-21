@@ -29,7 +29,7 @@
 
 ### ファインチューニング用のモデルを読み込みの失敗場合
 
-#### 読み込み失敗例(1)
+#### 読み込み失敗例「assert os.path.isfile(checkpoint_path)」
 下記はファインチューニング用のモデルを読み込みに失敗したときのエラーログになります。
 
 ```text
@@ -61,7 +61,7 @@
 (v1.1.0 では G_232000.pthとD_232000.pth)  
 
 
-#### 読み込み失敗例(2)
+#### 読み込み失敗例「EOFError: Ran out of input」
 下記はファインチューニング用のモデルを読み込みに失敗したときのエラーログになります。
 
 ```
@@ -84,7 +84,7 @@ EOFError: Ran out of input
 01_Create_Configfile.ipynbの「3 事前学習済みモデルのダウンロード」までを実行することで、正しいファイルを取得できます。  
 「3 事前学習済みモデルのダウンロード」が終わった後で、再度02_Train_MMVC.ipynbを実行すると学習が開始されます。
 
-#### 読み込み失敗例「ValueError: loaded state dict contains a parameter group that doesn't match the size of optimizer's group」
+#### 読み込み失敗例「ValueError: loaded state dict …」
 
 ```
 ValueError: loaded state dict contains a parameter group that doesn't match the size of optimizer's group
