@@ -93,6 +93,15 @@ ValueError: loaded state dict contains a parameter group that doesn't match the 
 このエラーは、最初に読み込んでる学習済みデータG,Dがバージョン違いで読み込めない場合に出ます。  
 学習済みデータがバージョン毎に互換性がない場合があるため、バージョンに合った学習済みデータをダウンロードして利用してください。
 
+#### 読み込み失敗例「RuntimeError: CUDA out of memory.」
+
+```
+RuntimeError: CUDA out of memory.
+```
+
+メモリが足りない場合に発生します。  
+{MMVCを置いた場所}/config/train_config.jsonか{MMVCを置いた場所}/config/train_config_zundamon.jsonにある"batch_size"の数値を下げると実行できるようになります。
+
 
 ## detasetにデータが正しく配置されていない場合
 
