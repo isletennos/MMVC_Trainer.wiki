@@ -202,6 +202,16 @@ train.logをブラウザで開き、検索(Ctrl + F)で「loss/g/mel : tensor(�
 > 2022-09-07 02:03:19,424	20220306_24000	INFO	loss/g/mel : tensor(**_19.8860_**, device='cuda:0') lloss/g/kl : tensor(1.3589, device='cuda:0') lloss/g/note_kl : tensor(6.2868, device='cuda:0')  
 > 2022-09-07 02:03:19,426	20220306_24000	INFO	Saving model and optimizer state at iteration 41 to ./logs/20220306_24000/**_G_4000.pth_**
 
+## β版はどこからダウンロードできますか？  
+![スクリーンショット 2022-10-12 222956](https://user-images.githubusercontent.com/858681/195360453-25f6cdf8-2755-4cdb-9605-0ef9e8321e1f.jpg)  
+[こちら](https://github.com/isletennos/MMVC_Trainer)のページにある「main」ボタンを押すと開発中のバージョン一覧が出てきます。  
+β版のバージョンを選択してください。  
+(スクリーンショットはv1.3.1.3の時のものです。どのバージョンがβ版になるかは開発状況によって変わります。詳しくはDiscordをご確認ください)  
+  
+![スクリーンショット 2022-10-12 223023](https://user-images.githubusercontent.com/858681/195358986-2f09b61f-d3a8-41db-baf8-b522dc0b1f2b.jpg)  
+選択すると「main」ボタンの表記がバージョン名になります。  
+その状態で画面右の緑色のボタン「Code」を押して、「Download ZIP」を押すとダウンロードができます。  
+
 # MMVC_Clientについて
 
 ## ファイルの指定方法が間違ってる場合(ローカル版)
