@@ -19,11 +19,14 @@ pipenvのインストールと環境変数の設定をします。
 ```powershell
 pip install --upgrade pip
 pip install pipenv
-$pythonuserpath = python -m site --user-site
-$ENV:Path += ";" + $pythonuserpath.Replace('site-packages', 'Scripts')
+$pythonUserPath = python -m site --user-site
+$pythonUserPath = $pythonUserPath.Replace('site-packages', 'Scripts')
+$ENV:Path += ";" + $pythonUserPath
+$userPath = [System.Environment]::GetEnvironmentVariable("Path", "User")
+$userPath += ";" + $pythonUserPath
+[System.Environment]::SetEnvironmentVariable("Path", $userPath, "User")
 $ENV:PIPENV_VENV_IN_PROJECT = '.venv'
-[System.Environment]::SetEnvironmentVariable("Path", $ENV:Path, "User")
-[System.Environment]::SetEnvironmentVariable("PIPENV_VENV_IN_PROJECT", $ENV:PIPENV_VENV_IN_PROJECT, "User")
+[System.Environment]::SetEnvironmentVariable("PIPENV_VENV_IN_PROJECT", ".venv", "User")
 ```
 
 pyinstallerをインストールします。
