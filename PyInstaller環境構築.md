@@ -1,3 +1,7 @@
+MMVC_ClientもPythonで書かれているため、Windowsでクライアントを動かすためにはpythonの環境を整備する必要があります。  
+それが一般ユーザには手間だと思われるので、PyInstallerを使ってexe化して配布するようにしています。  
+ここではそのPyInstallerでexe化するための構築手順が説明されています。
+
 # 前提条件
 
 - Windows11上で実行
