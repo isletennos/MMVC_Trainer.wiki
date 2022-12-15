@@ -91,8 +91,8 @@ pipenv run pip install .\PyAudio-0.2.11-cp39-cp39-win_amd64.whl
 .\makeexe.ps1
 ```
 
-「dist」フォルダに「mmvc_client」が生成されます。  
-これをフォルダごと実行したい環境にコピーして、mmvc_client.exeを実行すれば実行可能です。
+「dist」フォルダに「mmvc_client」フォルダと「output_audio_device_list.exe」が生成されます。  
+これをフォルダごと実行したい環境にコピーして「mmvc_client\mmvc_client.exe」を実行してください。
 
 <details>
 <summary>makeexe.ps1 でやっている内容</summary>
@@ -101,6 +101,7 @@ pipenv run pip install .\PyAudio-0.2.11-cp39-cp39-win_amd64.whl
 
 ```powershell
 pipenv run pyinstaller mmvc_client.py --add-binary "./.venv/Lib/site-packages/onnxruntime/capi/onnxruntime_providers_shared.dll;./onnxruntime/capi/" --add-binary "./.venv/Lib/site-packages/onnxruntime/capi/DirectML.dll;./onnxruntime/capi/" --collect-data librosa --onedir --clean -y
+pipenv run pyinstaller output_audio_device_list.py --onefile
 ```
 
 - onefile だと起動が遅いため onedir での生成を指定
