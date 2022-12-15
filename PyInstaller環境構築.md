@@ -7,14 +7,40 @@
 
 # おおまかな流れ
 
-- pipenvとpyinstallerをインストール
 - クライアントのソースを配置
+- pipenvをインストール
 - PyInstaller用のpipenv環境の構築
-- PyInstallerによるexe生成
+- PyInstallerでexe生成
 
-# pipenvとpyinstallerをインストール
+# クライアントのソースを配置
 
-pipenvのインストールと環境変数の設定をします。
+適当なフォルダ上で
+
+```powershell
+git clone https://github.com/isletennos/MMVC_Client.git -b v0.2.3.0 --depth 1
+```
+
+などでクライアントのソースをcloneします。
+
+gitが入っていない場合などは「**v0.2.3.0**」ブランチのzipファイルをダウンロードして展開してください。
+
+以降、クライアントのソースが「MMVC_Client」フォルダ内に入っていることとします。
+
+# pipenvのインストール
+
+普段pipenvを使われていない場合、pipenvのインストールと環境変数の設定が必要です。  
+pipenvのインストールで「Path」と「PIPENV_VENV_IN_PROJECT」の設定が必要で、つまづくことが多いのでバッチファイルを用意してあります。
+pipenv環境のインストールは一度だけ行ってください。
+
+```powershell
+cd MMVC_Client\python
+.\install_pipenv.ps1
+```
+
+<details>
+<summary>install_pipenv.ps1 でやっている内容</summary>
+
+<div>
 
 ```powershell
 pip install --upgrade pip
@@ -29,29 +55,16 @@ $ENV:PIPENV_VENV_IN_PROJECT = '.venv'
 [System.Environment]::SetEnvironmentVariable("PIPENV_VENV_IN_PROJECT", ".venv", "User")
 ```
 
-pyinstallerをインストールします。
+- pipenvのインストール
+- 環境変数Pathにpipenvがインストールされたディレクトリの追加
+- 環境変数PIPENV_VENV_IN_PROJECTに「.venv」を設定
 
-```powershell
-pip install pyinstaller
-```
-
-# クライアントのソースを配置
-
-適当なフォルダ上で
-
-```powershell
-git clone --depth 1 https://github.com/isletennos/MMVC_Client.git
-```
-
-などでクライアントのソースをcloneします。
-
-gitが入っていない場合など、zipファイルをダウンロードして展開しても良いです。
-
-以降、クライアントのソースが「MMVC_Client」フォルダ内に入っていることとします。
+</div>
+</details>
 
 # PyInstaller用のpipenv環境の構築
 
-「MMVC_Client」フォルダ内にてpipenv環境にて必要なパッケージをインストールします。
+「MMVC_Client\python」フォルダ内にてpipenv環境の構築を行います。
 
 ```powershell
 cd MMVC_Client\python
@@ -70,17 +83,29 @@ PyAudioは素直に入らないのでローカルにファイルをダウンロ�
 pipenv run pip install .\PyAudio-0.2.11-cp39-cp39-win_amd64.whl
 ```
 
-# PyInstallerでexeファイルの生成
+# PyInstallerでexe生成
 
-オプション指定が複雑なためバッチファイル化してあるので、下記バッチファイルからPyInstallerを起動してexeを生成します。
+下記バッチファイルからPyInstallerを起動してexeを生成します。
 
 ```powershell
-makeexe.bat
+.\makeexe.ps1
 ```
 
-「dist」フォルダに「mmvc_client」が生成されます。
+「dist」フォルダに「mmvc_client」が生成されます。  
+これをフォルダごと実行したい環境にコピーして、mmvc_client.exeを実行すれば実行可能です。
 
-# 参考
+<details>
+<summary>makeexe.ps1 でやっている内容</summary>
+
+<div>
+
+```powershell
+pipenv run pyinstaller mmvc_client.py --add-binary "./.venv/Lib/site-packages/onnxruntime/capi/onnxruntime_providers_shared.dll;./onnxruntime/capi/" --add-binary "./.venv/Lib/site-packages/onnxruntime/capi/DirectML.dll;./onnxruntime/capi/" --collect-data librosa --onedir --clean -y
+```
+
+- onefile だと起動が遅いため onedir での生成を指定
+- onnxruntimeで必要なdllを明示的にコピーするように指定
+- librosaでサンプルデータがないというエラーに対応する
 
 noisereduce（というかlibrosa）で問題があり、pipenv環境でないと上手く構築できなかったため、pipenv環境の構築が必要  
 librosaのregistry.txtが存在しないというエラーは下記エントリを参考に「--collect-data librosa」を付けることで解決  
@@ -92,3 +117,6 @@ pipenvで作った場合、エラーメッセージよりlibrosaのregistry.txt�
 ```
  FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ksato\\AppData\\Local\\Temp\\_MEI133602\\librosa\\util\\example_data\\registry.txt'
 ```
+
+</div>
+</details>
