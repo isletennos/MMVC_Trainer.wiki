@@ -29,7 +29,7 @@ gitが入っていない場合などは「**v0.2.3.0**」ブランチのzipフ�
 # pipenvのインストール
 
 普段pipenvを使われていない場合、pipenvのインストールと環境変数の設定が必要です。  
-pipenvのインストールで「Path」と「PIPENV_VENV_IN_PROJECT」の設定が必要で、つまづくことが多いのでバッチファイルを用意してあります。
+pipenvのインストールで「Path」と「PIPENV_VENV_IN_PROJECT」の設定が必要で、つまづくことが多いのでバッチファイルを用意してあります。  
 pipenv環境のインストールは一度だけ行ってください。
 
 ```powershell
