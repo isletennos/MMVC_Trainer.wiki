@@ -69,7 +69,7 @@ v1.3でもほぼこのチュートリアル動画の通りでも導入できま�
 ## MMVCコミュニティ
 
 MMVCコミュニティ
-https://discord.gg/PgspuDSTEc
+https://discord.gg/2MGysH3QpD
 
 開発の最新情報や、不明点のお問合せ、MMVCの活用法などMMVCに関するDiscordコミュニティサーバです。  
 最新情報はDiscord上でやり取りされている場合が多く、疑問点などへの回答もすぐ誰かがしてくれることが多いので、参加されることをお勧めします。  
