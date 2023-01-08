@@ -24,8 +24,10 @@ https://github.com/isletennos/MMVC_Client
 
 ## インストールと導入方法
 
+MMVC_TrainerとMMVC_Clientのページから下記を参考にインストールしてください。
+
 - MMVC_Trainer  
-「Colabで開く」からインストールを行うか、[[ローカル環境構築]]を参照してPCへインストールを行ってください。
+「Open in Colab」からGoogle Driveにインストールするか、[[ローカル環境構築]]を参照してPCへインストールを行ってください。
 
 - MMVC_Client
 圧縮ファイルをダウンロードして任意のフォルダに展開して利用してください。
