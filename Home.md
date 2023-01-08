@@ -35,12 +35,15 @@ MMVC_TrainerとMMVC_Clientのページから下記を参考にインストール
 ### 詳しい導入方法動画
 
 ### v1.3.2 版
+| 内容   | ニコニコ動画 | YouTube |
+|:-------|:------------|:--------|
 | AMD,IntelGPUサポート | [ニコニコ動画](https://www.nicovideo.jp/watch/sm41623149)| [YouTube](https://www.youtube.com/watch?v=F21VLKOrifg)|  
 
 ### v1.2.1.x 版
 v1.3でもほぼこのチュートリアル動画の通りでも導入できます。
+| 内容   | ニコニコ動画 | YouTube |
+|:-------|:------------|:--------|
 | 前準備編　　　 | [ニコニコ動画](https://www.nicovideo.jp/watch/sm40415108) | [YouTube](https://www.youtube.com/watch?v=gq1Hpn5CARw&ab_channel=popi) |
-|:--------------|:------------|:------------|
 | 要修正音声　　 | [ニコニコ動画](https://www.nicovideo.jp/watch/sm40420683)| [YouTube](https://youtu.be/NgzC7Nuk6gg)  |
 | 前準備編2 　　 | [ニコニコ動画](https://www.nicovideo.jp/watch/sm40445164)| [YouTube](https://youtu.be/m4Jew7sTs9w)  
 | 学習編_前1　　 | [ニコニコ動画](https://www.nicovideo.jp/watch/sm40467662)| [YouTube](https://youtu.be/HRSPEy2jUvg)  
