@@ -304,9 +304,11 @@ myprofile.confのpathはコマンドライン引数でも指定することが�
 
 ## MMVCで使っている技術や動作原理について知りたいです。
 
-MMVCはVITSと呼ばれる技術、および[ソースコード](https://github.com/jaywalnut310/vits)を元に作られています。  
+MMVCはVITSと呼ばれる技術、および[ソースコード](https://github.com/jaywalnut310/vits)を元に作られています。
+
 - [【機械学習】VITSでアニメ声へ変換できるボイスチェンジャー&読み上げ器を作った話](https://qiita.com/zassou65535/items/00d7d5562711b89689a8)
 - [VITSの紹介と解説](https://docs.google.com/presentation/d/19GNmEBcshf71ED5zRh8I8oIL5uAE0d-tJL1mlnR_4cw)
+
 が概念を理解する上で大変参考になります。  
 
 ## バージョンの数値が上がると何が起きますか？
