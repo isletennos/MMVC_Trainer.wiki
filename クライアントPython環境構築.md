@@ -65,7 +65,7 @@ cd MMVC_Client\python
 
 # MMVC_Clientの実行環境を構築
 
-「MMVC_Client\python」フォルダ内にてMMVC_Clientの環境の構築を行います。
+「MMVC_Client\python」フォルダ内にてMipenv環境内にMMVC_Clientで利用するモジュールのインストールを行います。
 
 ```powershell
 cd MMVC_Client\python
