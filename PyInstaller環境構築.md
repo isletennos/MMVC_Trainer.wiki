@@ -21,12 +21,12 @@ MMVC_ClientもPythonで書かれているため、Windowsでクライアント�
 適当なフォルダ上で
 
 ```powershell
-git clone https://github.com/isletennos/MMVC_Client.git -b v0.2.3.0 --depth 1
+git clone https://github.com/isletennos/MMVC_Client.git -b main --depth 1
 ```
 
 などでクライアントのソースをcloneします。
 
-gitが入っていない場合などは「**v0.2.3.0**」ブランチのzipファイルをダウンロードして展開してください。
+gitが入っていない場合などは「**main**」ブランチのzipファイルをダウンロードして展開してください。
 
 以降、クライアントのソースが「MMVC_Client」フォルダ内に入っていることとします。
 
