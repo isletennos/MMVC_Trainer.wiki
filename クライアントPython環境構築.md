@@ -90,4 +90,9 @@ pipenv run pip install .\PyAudio-0.2.11-cp39-cp39-win_amd64.whl
 pipenv shell
 ```
 
-普段anacondaでconda環境に入って利用している場合「conda deactivate」して一度conda環境を抜けてからpipenv環境に入ってください。
+（普段anacondaでconda環境に入って利用している場合「conda deactivate」して一度conda環境を抜けてからpipenv環境に入ってください。）
+
+例えばpythonでmmvc_clientを実行するには以下のようにします。
+```powershell
+python python\mmvc_client.py conf\myprofile.conf
+```
