@@ -23,15 +23,15 @@ ONNXではなく従来のGPUでの推論をするにはCUDAの実行環境が必
 
 現在のバージョンではCUDA11.1を利用しているため、下記URLから該当のバージョンをインストールします。  
 - NVIDIAドライバ  
- 　NVIDIA ドライバのダウンロードページ: https://www.nvidia.co.jp/Download/index.aspx?lang=jp  
- 　NVIDIA Geforce RTX30xx STUDIO など、利用GPUの「STUDIO」版
+  NVIDIA ドライバのダウンロードページ: https://www.nvidia.co.jp/Download/index.aspx?lang=jp  
+  NVIDIA Geforce RTX30xx STUDIO など、利用GPUの「STUDIO」版
 - NVIDIA CUDAツールキット  
- 　NVIDIA CUDA ツールキットのダウンロードページ: https://developer.nvidia.com/cuda-toolkit-archive  
- 　CUDA 11.1.1
+  NVIDIA CUDA ツールキットのダウンロードページ: https://developer.nvidia.com/cuda-toolkit-archive  
+  CUDA 11.1.1
 - NVIDIA cuDNN  
- 　NVIDIA cuDNN のページ: https://developer.nvidia.com/rdp/cudnn-archive  
- 　cuDNN v8.2.1 for CUDA 11.x  
-   cuDNNのインストールはCUDAツールキットを入れたディレクトリ（C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.1）へzipの中身コピーして環境変数に追加（「CUDNN_PATH」を「C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.1」）することを手で行う必要がある。
+  NVIDIA cuDNN のページ: https://developer.nvidia.com/rdp/cudnn-archive  
+  cuDNN v8.2.1 for CUDA 11.x  
+  cuDNNのインストールはCUDAツールキットを入れたディレクトリ（C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.1）へzipの中身コピーして環境変数に追加（「CUDNN_PATH」を「C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.1」）することを手で行う必要がある。
 
 # Pythonのインストール 
 
@@ -65,7 +65,7 @@ cd MMVC_Client\python
 
 # MMVC_Clientの実行環境を構築
 
-「MMVC_Client\python」フォルダ内にてpipenv環境の構築を行います。
+「MMVC_Client\python」フォルダ内にてMMVC_Clientの環境の構築を行います。
 
 ```powershell
 cd MMVC_Client\python
@@ -84,7 +84,7 @@ PyAudioは素直に入らないのでローカルにファイルをダウンロ�
 pipenv run pip install .\PyAudio-0.2.11-cp39-cp39-win_amd64.whl
 ```
 
-## pipenv環境に入って作業をするには
+## pipenv環境に入って作業をする
 
 ```powershell
 pipenv shell
