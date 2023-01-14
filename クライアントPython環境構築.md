@@ -20,7 +20,8 @@ ONNXではなく従来のGPUでの推論をするにはCUDAの実行環境が必
 - NVIDIA CUDAツールキット
 - NVIDIA cuDNN
 の３つをインストールする必要がある。  
-現在のバージョンではCUDA11.1を利用しているため、下記URLから該当バージョンをインストールする
+
+現在のバージョンではCUDA11.1を利用しているため、下記URLから該当のバージョンをインストールします。  
 - NVIDIAドライバ  
  　NVIDIA ドライバのダウンロードページ: https://www.nvidia.co.jp/Download/index.aspx?lang=jp  
  　NVIDIA Geforce RTX30xx STUDIO など、利用GPUの「STUDIO」版
