@@ -271,6 +271,9 @@ myprofile.confのpathはコマンドライン引数でも指定することが�
 4. OKボタンを押して設定を保存する。
 5. 作成したショートカットから起動すればmyprofile.confが自動で読み込まれます。
 
+## MMVC使うときにVoiceMeeter通すとブツブツになる
+
+タスクマネージャー → 詳細 → audiodg.exe右クリック → 関係の設定(win11) → All Processesのチェックを外す → CPU1つのみ選択 → OK
 
 # データセットについて
 
