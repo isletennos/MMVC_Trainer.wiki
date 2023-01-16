@@ -65,7 +65,8 @@ cd MMVC_Client\python
 
 # MMVC_Clientの実行環境を構築
 
-「MMVC_Client\python」フォルダ内にてMipenv環境内にMMVC_Clientで利用するモジュールのインストールを行います。
+「MMVC_Client\python」フォルダ内にてpipenv環境内にMMVC_Clientで利用するモジュールのインストールを行います。  
+「Pipfile」の内容に従って環境が自動構築されます。
 
 ```powershell
 cd MMVC_Client\python
@@ -74,11 +75,12 @@ pipenv install
 
 ## PyAudioのインストール
 
-PyAudioは素直に入らないのでローカルにファイルをダウンロードして手で入れます。
+PyAudioだけはpipで素直に入らないのでローカルにファイルをダウンロードして手で入れます。
 
 [Archived: Python Extension Packages for Windows \- Christoph Gohlke](https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio)
 
-から、Pythonのバージョン(3.9)に合わせて「PyAudio‑0.2.11‑cp39‑cp39‑win_amd64.whl」をダウンロードします。
+から、Pythonのバージョン(3.9)に合わせて「PyAudio‑0.2.11‑cp39‑cp39‑win_amd64.whl」をダウンロードします。  
+その後、ダウンロードしたローカルファイルを指定してpipenv環境内にPyAudioをインストールします。
 
 ```powershell
 pipenv run pip install .\PyAudio-0.2.11-cp39-cp39-win_amd64.whl
@@ -92,7 +94,8 @@ pipenv shell
 
 （普段anacondaでconda環境に入って利用している場合「conda deactivate」して一度conda環境を抜けてからpipenv環境に入ってください。）
 
-例えばpythonでmmvc_clientを実行するには以下のようにします。
+例えば以下のようにpythonでmmvc_clientを実行します。
+
 ```powershell
 python python\mmvc_client.py conf\myprofile.conf
 ```
