@@ -390,7 +390,7 @@ https://discord.com/channels/957230290487619665/1058741301056643092/105874130105
 
 ## 私のコーパスをMMVC公式サポート音源にしたいです
 
-[原作者のTwitter](https://twitter.com/IsleTennos)か、[MMVCコミュニティサーバ](https://discord.gg/PgspuDSTEc)のIsleTennos#5740にDMにてお問合せください。
+[原作者のTwitter](https://twitter.com/IsleTennos)か、[MMVCコミュニティサーバ](https://discord.com/invite/2MGysH3QpD)のIsleTennos#5740にDMにてお問合せください。
 
 ## MMVCで使っている技術や動作原理について知りたいです。
 
